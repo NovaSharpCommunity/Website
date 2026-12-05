@@ -1,0 +1,26 @@
+# Build result
+.nuxt
+.output
+.nitro
+.data
+dist
+
+# Node
+node_modules
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# IDE
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+Thumbs.db

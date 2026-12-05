@@ -28,7 +28,7 @@ import Particle from '../components/Particle.vue'
                 </div>
             </div>
         </div>
-    </div>    
+    </div>
 </template>
 
 <style scoped>

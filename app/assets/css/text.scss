@@ -34,7 +34,7 @@ svg {
 @for $i from 0 through 3 {
     .sub-#{$i} {
         font-size: #{100%-($i * 10%)};
-        color: var(--color-gray-#{$i+2});
+        color: var(--color-gray-#{$i + 2});
     }
 }
 
