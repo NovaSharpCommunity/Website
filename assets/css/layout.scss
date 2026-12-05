@@ -1,0 +1,16 @@
+*,
+*:root {
+    margin: 0;
+    padding: 0;
+}
+
+.action-list {
+    display: flex;
+    gap: 1em;
+}
+
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+}

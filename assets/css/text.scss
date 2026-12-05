@@ -1,0 +1,44 @@
+*,
+*:root {
+    font-family: 'JetBrains Mono';
+    font-weight: normal;
+    vertical-align: top;
+}
+
+b {
+    font-weight: bold;
+    color: --color-gray-0;
+}
+
+strong {
+    font-weight: bolder;
+    color: --color-gray-0;
+}
+
+.upper {
+    text-transform: uppercase;
+}
+
+.lower {
+    text-transform: lowercase;
+}
+
+.chunk {
+    display: inline-block;
+}
+
+svg {
+    fill: currentColor;
+}
+
+@for $i from 0 through 3 {
+    .sub-#{$i} {
+        font-size: #{100%-($i * 10%)};
+        color: var(--color-gray-#{$i+2});
+    }
+}
+
+/* a */
+a {
+    text-decoration: none;
+}

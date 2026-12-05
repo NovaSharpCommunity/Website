@@ -1,0 +1,18 @@
+:root {
+    @for $i from 0 through 10 {
+        --color-gray-#{$i}: #{hsl(0, 0%, $i * 10%)};
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        @for $i from 0 through 10 {
+            --color-gray-#{$i}: #{hsl(0, 0%, (10 - $i) * 10%)};
+        }
+    }
+}
+
+body {
+    color: var(--color-gray-1);
+    background-color: var(--color-gray-9);
+}
