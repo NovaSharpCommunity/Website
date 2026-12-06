@@ -7,7 +7,7 @@ import Particle from '../components/Particle.vue'
     <div class="hero">
         <div class="container">
             <client-only>
-                <Particle class="partical-effect" src="https://logo.novasharp.org/favicon/favicon-128x128.png" />
+                <Particle class="partical-effect" src="https://logo.novasharp.org/favicon/favicon.svg" />
             </client-only>
             <div>
                 <img src="https://logo.novasharp.org/favicon/favicon.svg" alt="favicon" style="width: 2em; transform: translateX(-2px)" />
@@ -15,11 +15,11 @@ import Particle from '../components/Particle.vue'
                 <p>
                     <span class="chunk">具有高表达力的通用型编程语言，</span>
                     <span class="chunk">正在设计中，</span>
-                    <span class="chunk">正值 Beta 1.0</span>
+                    <span class="chunk">正值 Beta 1.1</span>
                 </p>
                 <br />
                 <div class="action-list">
-                    <a class="highlight button" href="https://github.com/NovaSharpCommunity/LanguageSpecification" target="_blank" rel="noopener noreferrer">前往语法设计最前沿 &raquo;</a>
+                    <a class="highlight button" href="https://github.com/NovaSharpCommunity/LanguageSpecification" target="_blank" rel="noopener noreferrer">语法文档 &raquo;</a>
                     <a class="button" href="https://github.com/WillowTree1184/ai-nsc" target="_blank" rel="noopener noreferrer">编译器原型</a>
                     <a class="button" href="https://github.com/NovaSharpCommunity" target="_blank" rel="noopener noreferrer">
                         <span class="icon" v-html="siGithub.svg" style="transform: scale(105%)" />
