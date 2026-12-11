@@ -3,8 +3,8 @@
 @use './button.scss';
 @use './layout.scss';
 
-*,
-*:root {
+:root {
+    color-scheme: light dark;
     outline: 0;
 }
 
