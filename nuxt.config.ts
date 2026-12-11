@@ -30,4 +30,6 @@ export default defineNuxtConfig({
         },
     },
     css: ['~/assets/css/main.scss', '@fontsource/jetbrains-mono/400.css', '@fontsource/jetbrains-mono/500.css', '@fontsource/jetbrains-mono/700.css', '@fontsource/jetbrains-mono/800.css'],
+    modules: ['@nuxtjs/color-mode'],
+    colorMode: { classSuffix: '' },
 })

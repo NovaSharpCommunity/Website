@@ -4,11 +4,10 @@
     }
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        @for $i from 0 through 10 {
-            --color-gray-#{$i}: #{hsl(0, 0%, (10 - $i) * 10%)};
-        }
+html.dark,
+html.dark :root {
+    @for $i from 0 through 10 {
+        --color-gray-#{$i}: #{hsl(0, 0%, (10 - $i) * 10%)};
     }
 }
 

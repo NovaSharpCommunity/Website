@@ -21,7 +21,7 @@ let W = 0,
     H = 0
 const mouse = { x: -9999, y: -9999 }
 
-const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches
+const canHover = window.matchMedia('(hover: hover)').matches
 
 function layout() {
     if (!imgEl || !imgEl.naturalWidth) return
