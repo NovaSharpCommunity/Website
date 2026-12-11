@@ -14,3 +14,10 @@
     width: 1em;
     height: 1em;
 }
+
+.middle-container {
+    container-type: inline-size;
+    max-width: 60em;
+    margin: auto;
+    padding: 0 1.5em;
+}
