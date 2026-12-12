@@ -21,6 +21,6 @@ npm-debug.log*
 # IDE
 .DS_Store
 .idea
-.vscode/*
+.vscode
 !.vscode/extensions.json
 Thumbs.db
