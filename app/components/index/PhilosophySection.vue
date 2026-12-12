@@ -30,14 +30,6 @@
             <p>隐式控制流的存在性仅与语义有关，不存在语义之外的隐式控制流</p>
         </div>
     </div>
-    <br />
-    <br />
-    <div class="middle-container">
-        <p class="sub-1">// 本网站正在构建中</p>
-        <p class="sub-2">return Alternative(NotImplementedError());</p>
-    </div>
-    <br />
-    <br />
 </template>
 
 <style scoped>
